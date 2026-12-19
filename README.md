@@ -1,46 +1,37 @@
-# Awesome-Electronic-Invoicing-Einvoicing
+![Awesome Electronic Invoicing Banner](assets/banner.svg)
 
-## Top Electronic Invoicing (eInvoicing) Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Electronic-Invoicing-Einvoicing/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Electronic-Invoicing-Einvoicing?style=flat-square" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Electronic-Invoicing-Einvoicing/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Electronic-Invoicing-Einvoicing?style=flat-square" alt="Last commit"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🧾 Awesome Electronic Invoicing (eInvoicing)
 
+> **Curated directory of SaaS e-invoicing platforms, PEPPOL Access Points, and open-source GitHub projects** for **PEPPOL BIS 3.0**, **OASIS UBL 2.1**, **EN 16931**, **Factur-X / ZUGFeRD**, **Continuous Transaction Controls (CTC)**, **India GST IRP**, **Saudi ZATCA**, **EU ViDA**, and **automated AP/AR e-invoicing**.  
+> **Last updated: December 2026**
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+This repository tracks leading **SaaS/commercial e-invoicing platforms** and **open-source e-invoicing projects** that automate structured machine-readable invoice exchange (XML, UBL 2.1, UN/CEFACT CII, Factur-X/ZUGFeRD hybrid PDF/A-3, EDI), real-time government tax clearance (India GST IRP, Saudi ZATCA Phase 2, Italy SDI, Mexico CFDI, Poland KSeF, EU ViDA), digital signatures (XAdES/PAdES/CAdES), and straight-through Accounts Payable (AP) / Accounts Receivable (AR) processing.
 
-*Focused on PEPPOL BIS 3.0, OASIS UBL, EN 16931, Factur-X / ZUGFeRD, Continuous Transaction Controls (CTC), India GST IRP / ZATCA Compliance & Automated AP/AR E-Invoicing*  
+## 📑 Table of Contents
 
-**Last updated: December 2026**
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💼 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Electronic Invoicing (eInvoicing)**. These platforms, PEPPOL Access Points, and validation libraries automate structured machine-readable invoice exchange (XML, UBL 2.1, CII, Factur-X/ZUGFeRD hybrid PDF/A-3, EDI), government tax portal clearance (India GST IRP, Saudi ZATCA, Italy SDI, Mexico CFDI, EU ViDA), digital signatures, and straight-through Accounts Payable / Accounts Receivable processing.
+The global electronic invoicing (e-invoicing) market is estimated at **$8.35 billion–$11.5 billion in 2025** and projected to reach **$9.65 billion–$21+ billion in 2026** (14%–28%+ CAGR), propelled by mandatory B2B/B2G Continuous Transaction Controls (CTC) across Europe, Latin America, the Middle East, and APAC. The sector is **highly fragmented** at the vendor and regional level—with hundreds of local tax-clearance specialists, ERP plugins, and PEPPOL Access Points—while showing **moderate concentration** at the enterprise tier where global compliance networks (such as Thomson Reuters/Pagero, Avalara, Coupa, Basware, and Sovos) capture a significant share of multinational spend.
 
+---
 
-
-**Examples** include Xero eInvoicing, Pagero (Thomson Reuters), Basware, Tradeshift, Coupa, Tungsten Network (Kofax), Avalara E-Invoicing, Sovos, Billtrust, and Tipalti (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, PEPPOL Access Point & AS4 messaging engines (phase4, Oxalis), European EN 16931 / ZUGFeRD / Factur-X / UBL generators and validators (Mustangproject, peppol-commons, KoSIT Validator, Factur-X Python), and full-stack open-source ERPs with regional e-invoicing — ideal for fintech engineers, ERP developers, tax compliance architects, and CFOs.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## 💼 SaaS/Hosted Platforms
 
 | Product | Description | Starting Pricing | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,136 +46,94 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Sovos](https://sovos.com)** | Enterprise tax compliance software suite offering Continuous Transaction Controls (CTC), real-time e-invoice clearance, VAT reporting, and global e-archiving. | Starts at **~$15,000/year** (core tax compliance; enterprise $15,000–$250,000+/year) | **0-day free trial** (no self-serve trial; custom sales demo & PoC evaluation only) | **~$350M–$500M+ Annual Revenue** (private equity-backed by Hg & TA Associates) |
 | **[Basware](https://basware.com)** | Enterprise Accounts Payable automation and e-invoicing network connecting buyers and suppliers globally with automated invoice capture, 3-way matching, and global tax compliance. | Starts at **~£28,000/year** (~$35,000/year for ~6,000 invoices on UK G-Cloud; ~$100,000/year typical enterprise) | **0-day free trial** (no self-serve trial; custom live demo & ROI assessment only) | **~$180M–$250M Annual Revenue** (taken private by Accel-KKR) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub star count (descending):
 
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub stars"/></a>  
+  Modular open-source ERP and business suite offering built-in UBL 2.1, Factur-X, XRechnung, PEPPOL integration, and regional fiscal localization modules.
 
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** <a href="https://github.com/paperless-ngx/paperless-ngx/stargazers"><img src="https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white" alt="GitHub stars"/></a>  
+  Self-hosted open-source document management system widely used to archive incoming PDF/XML e-invoices with OCR, tagging, and audit retention.
 
-- **[phase4 (PEPPOL & AS4 Messaging Engine)](https://github.com)**  
-
-  Flagship open-source Java library and standalone server implementing the AS4 messaging profile and PEPPOL eDelivery network specifications for certified PEPPOL Access Points.
-
-
-
-- **[Oxalis (OpenPEPPOL Access Point)](https://github.com)**  
-
-  Industry-standard, community-maintained open-source PEPPOL Access Point and SMP (Service Metadata Publisher) client for exchanging standardized UBL e-invoices across Europe and APAC.
-
-
-
-- **[Mustangproject (ZUGFeRD & Factur-X Engine)](https://github.com)**  
-
-  Comprehensive open-source Java library, CLI, and REST microservice for reading, writing, and validating hybrid PDF/A-3 + XML electronic invoices compliant with EN 16931, ZUGFeRD, and Factur-X.
-
-
-
-- **[peppol-commons & phive (`phax/phive`)](https://github.com)**  
-
-  Leading open-source Java validation engine and rule repository for verifying OASIS UBL, UN/CEFACT CII, PEPPOL BIS Billing 3.0, XRechnung, and EN 16931 electronic invoices.
-
-
-
-- **[KoSIT Validator (XRechnung & EN 16931)](https://github.com)**  
-
-  Official open-source XML schema and Schematron validation engine developed by Germany's Coordination Office for IT Standards (KoSIT) for validating XRechnung and European e-invoices.
-
-
-
-- **[Factur-X Python (`akretion/factur-x`)](https://github.com)**  
-
-  Clean open-source Python library and CLI for generating and extracting Factur-X and ZUGFeRD hybrid PDF/A-3 + XML electronic invoices in ERP and billing pipelines.
-
-
-
-- **[Ecosio / OpenPEPPOL SMP (`phax/peppol-smp-server`)](https://github.com)**  
-
-  Open-source PEPPOL Service Metadata Publisher (SMP) server enabling service providers to publish participant capabilities and routing endpoints on the PEPPOL network.
-
-
-
-- **[ERPNext (Frappe Regional E-Invoicing & India Compliance)](https://github.com)**  
-
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub stars"/></a>  
   Full-featured open-source ERP featuring native electronic invoicing, IRN/QR code generation for India GST e-Invoicing, Saudi ZATCA Phase 2 clearance, and UBL/PEPPOL exports.
 
-
-
-- **[Odoo Community Edition (EDI & Electronic Invoicing)](https://github.com)**  
-
-  Modular open-source business suite offering built-in UBL 2.1, Factur-X, XRechnung, PEPPOL integration, and regional fiscal localization modules.
-
-
-
-- **[Invoice Ninja](https://github.com)**  
-
-  Flagship open-source invoicing and client portal platform supporting structured UBL/XML e-invoice generation alongside branded PDF delivery and 40+ payment gateways.
-
-
-
-- **[Dolibarr ERP & CRM](https://github.com)**  
-
-  Lightweight open-source ERP and invoicing system supporting Factur-X hybrid PDF/XML e-invoices, UBL exports, and automated customer billing workflows.
-
-
-
-- **[UblSharp & UBL-2.1 Libraries (`UblSharp/UblSharp`)](https://github.com)**  
-
-  Open-source .NET C# object model and XML serializer/deserializer for strongly typed creation and parsing of OASIS Universal Business Language (UBL 2.0 / 2.1) e-invoices.
-
-
-
-- **[Node-UBL / E-Invoice Tools (`invopop/gobl`)](https://github.com)**  
-
-  Modern open-source Go library and JSON schema format (GOBL - Go Business Language) designed to normalize tax calculations and convert cleanly into UBL, CII, Factur-X, CFDI, and ZATCA formats.
-
-
-
-- **[veraPDF](https://github.com)**  
-
-  Industry-standard open-source PDF/A validator backed by the PDF Association—essential for verifying that hybrid Factur-X and ZUGFeRD invoices strictly meet ISO 19005 PDF/A-3 archival standards.
-
-
-
-- **[eIDAS DSS (Digital Signature Services - European Commission)](https://github.com)**  
-
-  Official open-source Java library for creating and validating XAdES and PAdES cryptographic electronic signatures required by government e-invoicing clearance portals (such as ZATCA and SDI).
-
-
-
-- **[Gotenberg](https://github.com)**  
-
+- **[Gotenberg (`gotenberg/gotenberg`)](https://github.com/gotenberg/gotenberg)** <a href="https://github.com/gotenberg/gotenberg/stargazers"><img src="https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white" alt="GitHub stars"/></a>  
   Docker-powered stateless open-source API microservice converting HTML templates into PDF/A-compliant documents ready for XML attachment and Factur-X/ZUGFeRD packaging.
 
+- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** <a href="https://github.com/invoiceninja/invoiceninja/stargazers"><img src="https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white" alt="GitHub stars"/></a>  
+  Flagship open-source invoicing and client portal platform supporting structured UBL/XML e-invoice generation alongside branded PDF delivery and 40+ payment gateways.
 
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="GitHub stars"/></a>  
+  Free, open-source online accounting software for small businesses featuring double-entry accounting, multi-currency invoicing, and extensible tax/e-invoicing apps.
 
-- **[WeasyPrint](https://github.com)**  
-
+- **[WeasyPrint (`Kozea/WeasyPrint`)](https://github.com/Kozea/WeasyPrint)** <a href="https://github.com/Kozea/WeasyPrint/stargazers"><img src="https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white" alt="GitHub stars"/></a>  
   Open-source HTML/CSS-to-PDF rendering engine widely used with `factur-x` and `pypdf` to generate programmable PDF/A-3b human-readable invoice layers.
 
+- **[Dolibarr ERP & CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** <a href="https://github.com/Dolibarr/dolibarr/stargazers"><img src="https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white" alt="GitHub stars"/></a>  
+  Lightweight open-source ERP and invoicing system supporting Factur-X hybrid PDF/XML e-invoices, UBL exports, and automated customer billing workflows.
 
+- **[Apache Camel (`apache/camel`)](https://github.com/apache/camel)** <a href="https://github.com/apache/camel/stargazers"><img src="https://img.shields.io/github/stars/apache/camel?style=social&color=white" alt="GitHub stars"/></a>  
+  Enterprise open-source integration framework with AS4, SFTP, XML, and XSLT components used to bridge legacy ERP flat files (IDoc, EDIFACT, CSV) into standardized UBL/CII e-invoice formats.
 
-- **[FatturaPA / SDI Open Tools (`italia/fatturapa-validation` & Python/PHP libraries)](https://github.com)**  
+- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** <a href="https://github.com/killbill/killbill/stargazers"><img src="https://img.shields.io/github/stars/killbill/killbill?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source subscription billing and payments platform with extensible invoicing, tax integration plugins, and multi-currency ledger support.
 
-  Open-source libraries and XSD/Schematron validators for generating, signing (`CAdES`/`XAdES`), and parsing Italian FatturaPA XML e-invoices.
+- **[eIDAS DSS (`esig/dss`)](https://github.com/esig/dss)** <a href="https://github.com/esig/dss/stargazers"><img src="https://img.shields.io/github/stars/esig/dss?style=social&color=white" alt="GitHub stars"/></a>  
+  Official European Commission open-source Java library for creating and validating XAdES, PAdES, and CAdES cryptographic electronic signatures required by government e-invoicing clearance portals.
 
+- **[Mustangproject (`ZUGFeRD/mustangproject`)](https://github.com/ZUGFeRD/mustangproject)** <a href="https://github.com/ZUGFeRD/mustangproject/stargazers"><img src="https://img.shields.io/github/stars/ZUGFeRD/mustangproject?style=social&color=white" alt="GitHub stars"/></a>  
+  Comprehensive open-source Java library, CLI, and REST microservice for reading, writing, and validating hybrid PDF/A-3 + XML electronic invoices compliant with EN 16931, ZUGFeRD, and Factur-X.
 
+- **[veraPDF (`veraPDF/veraPDF-library`)](https://github.com/veraPDF/veraPDF-library)** <a href="https://github.com/veraPDF/veraPDF-library/stargazers"><img src="https://img.shields.io/github/stars/veraPDF/veraPDF-library?style=social&color=white" alt="GitHub stars"/></a>  
+  Industry-standard open-source PDF/A validator backed by the PDF Association—essential for verifying that hybrid Factur-X and ZUGFeRD invoices strictly meet ISO 19005 PDF/A-3 archival standards.
 
-- **[ZATCA E-Invoicing SDK Open Wrappers (`zatca-xml` / `fatoora` tools)](https://github.com)**  
+- **[GOBL (`invopop/gobl`)](https://github.com/invopop/gobl)** <a href="https://github.com/invopop/gobl/stargazers"><img src="https://img.shields.io/github/stars/invopop/gobl?style=social&color=white" alt="GitHub stars"/></a>  
+  Modern open-source Go library and JSON schema format (Go Business Language) designed to normalize tax calculations and convert cleanly into UBL, CII, Factur-X, CFDI, and ZATCA formats.
 
-  Community open-source libraries in Python, Node.js, PHP, and Go automating Saudi ZATCA Phase 2 cryptographic stamping (CSID), TLV QR code encoding, and clearance API submission.
+- **[Factur-X Python (`akretion/factur-x`)](https://github.com/akretion/factur-x)** <a href="https://github.com/akretion/factur-x/stargazers"><img src="https://img.shields.io/github/stars/akretion/factur-x?style=social&color=white" alt="GitHub stars"/></a>  
+  Clean open-source Python library and CLI for generating and extracting Factur-X and ZUGFeRD hybrid PDF/A-3 + XML electronic invoices in ERP and billing pipelines.
 
+- **[phase4 (`phax/phase4`)](https://github.com/phax/phase4)** <a href="https://github.com/phax/phase4/stargazers"><img src="https://img.shields.io/github/stars/phax/phase4?style=social&color=white" alt="GitHub stars"/></a>  
+  Flagship open-source Java library and standalone server implementing the AS4 messaging profile and PEPPOL eDelivery network specifications for certified PEPPOL Access Points.
 
+- **[OpenPEPPOL SMP (`phax/peppol-smp-server`)](https://github.com/phax/peppol-smp-server)** <a href="https://github.com/phax/peppol-smp-server/stargazers"><img src="https://img.shields.io/github/stars/phax/peppol-smp-server?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source PEPPOL Service Metadata Publisher (SMP) server enabling service providers to publish participant capabilities and routing endpoints on the PEPPOL network.
 
-- **[India GST E-Invoice & IRP Open-Source SDKs (`gst-einvoice` / `irn-generator`)](https://github.com)**  
+- **[KoSIT Validator (`itplr-kosit/validator`)](https://github.com/itplr-kosit/validator)** <a href="https://github.com/itplr-kosit/validator/stargazers"><img src="https://img.shields.io/github/stars/itplr-kosit/validator?style=social&color=white" alt="GitHub stars"/></a>  
+  Official open-source XML schema and Schematron validation engine developed by Germany's Coordination Office for IT Standards (KoSIT) for validating XRechnung and European EN 16931 e-invoices.
 
-  Open-source libraries for constructing NIC/IRP-compliant JSON payloads, signing QR codes, and reconciling GSTR-1 / e-Way Bill records in Python, Node.js, and Java.
+- **[Oxalis (`OxalisCommunity/oxalis`)](https://github.com/OxalisCommunity/oxalis)** <a href="https://github.com/OxalisCommunity/oxalis/stargazers"><img src="https://img.shields.io/github/stars/OxalisCommunity/oxalis?style=social&color=white" alt="GitHub stars"/></a>  
+  Industry-standard, community-maintained open-source PEPPOL Access Point and SMP client for exchanging standardized UBL e-invoices across Europe and APAC.
 
+- **[UblSharp (`UblSharp/UblSharp`)](https://github.com/UblSharp/UblSharp)** <a href="https://github.com/UblSharp/UblSharp/stargazers"><img src="https://img.shields.io/github/stars/UblSharp/UblSharp?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source .NET C# object model and XML serializer/deserializer for strongly typed creation and parsing of OASIS Universal Business Language (UBL 2.0 / 2.1) e-invoices.
 
+- **[phive (`phax/phive`)](https://github.com/phax/phive)** <a href="https://github.com/phax/phive/stargazers"><img src="https://img.shields.io/github/stars/phax/phive?style=social&color=white" alt="GitHub stars"/></a>  
+  Leading open-source Java validation engine and rule repository for verifying OASIS UBL, UN/CEFACT CII, PEPPOL BIS Billing 3.0, XRechnung, and EN 16931 electronic invoices.
 
-### Additional Strong Open-Source Options
+---
 
+## 🤝 How to Contribute
 
+Contributions are welcome! Open a Pull Request to add or update SaaS platforms, open-source e-invoicing libraries, or regional compliance tools. Please keep descriptions factual and link to official websites or repositories.
 
-- **[Paperless-ngx](https://github.com)** — Self-hosted open-source document management system widely used to archive incoming PDF/XML e-invoices with OCR, tagging, and audit retention.
+---
 
-- **[Apache Camel (with AS4, SFTP, XML & XSLT Components)](https://github.com)** — Enterprise open-source integration framework used to bridge legacy ERP flat files (IDoc, EDIFACT, CSV) into standardized UBL/CII e-invoice formats.
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Electronic-Invoicing-Einvoicing&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Electronic-Invoicing-Einvoicing&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Electronic Invoicing**! If you found this curated list helpful:
+
+- ⭐ **Star** this repository to bookmark it and help others discover it.
+- 🍴 **Fork** it to customize or contribute new e-invoicing tools.
+- 📢 **Share** it with fintech engineers, ERP developers, and tax compliance teams.
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and updates.
