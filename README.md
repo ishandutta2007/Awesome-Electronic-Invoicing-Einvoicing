@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero eInvoicing](https://xero.com)**  
-
-  Cloud accounting platform with built-in PEPPOL e-invoicing enabling businesses across Australia, New Zealand, Singapore, and Europe to send and receive structured invoices directly between accounting systems.
-
-
-
-- **[Pagero (by Thomson Reuters)](https://pagero.com)**  
-
-  Global smart business network and PEPPOL Access Point automating cross-border e-invoicing, Continuous Transaction Controls (CTC) tax clearance, and ERP format translation across 140+ countries.
-
-
-
-- **[Basware](https://basware.com)**  
-
-  Enterprise Accounts Payable automation and e-invoicing network connecting buyers and suppliers globally with automated invoice capture, 3-way matching, and global tax compliance.
-
-
-
-- **[Tradeshift](https://tradeshift.com)**  
-
-  Cloud-based supply chain payments and B2B e-invoicing marketplace enabling digital invoice exchange, dynamic discounting, and government tax clearance workflows.
-
-
-
-- **[Coupa](https://coupa.com)**  
-
-  Business Spend Management (BSM) platform offering compliant global e-invoicing, supplier portals, automated PO-to-invoice matching, and tax authority clearance across dozens of jurisdictions.
-
-
-
-- **[Tungsten Network (by Kofax / Tungsten Automation)](https://tungstenautomation.com)**  
-
-  Global B2B e-invoicing network providing compliant electronic invoice delivery, tax archiving, and AP automation for multinational enterprises.
-
-
-
-- **[Avalara E-Invoicing and Live Reporting](https://avalara.com)**  
-
-  Global tax compliance and real-time e-invoicing API unifying PEPPOL, EU ViDA, Latin American clearance models, and automated indirect tax calculations.
-
-
-
-- **[Sovos](https://sovos.com)**  
-
-  Enterprise tax compliance software suite offering Continuous Transaction Controls (CTC), real-time e-invoice clearance, VAT reporting, and global e-archiving.
-
-
-
-- **[Billtrust](https://billtrust.com)**  
-
-  B2B Accounts Receivable automation platform streamlining multi-channel electronic invoice presentment, customer billing portals, and automated cash application.
-
-
-
-- **[Tipalti](https://tipalti.com)**  
-
-  Global payables automation platform combining supplier tax form validation, OCR/e-invoice capture, approval workflows, and cross-border mass payouts.
+| Product | Description | Starting Pricing | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Xero eInvoicing](https://xero.com)** | Cloud accounting platform with built-in PEPPOL e-invoicing enabling businesses across Australia, New Zealand, Singapore, and Europe to send and receive structured invoices directly between accounting systems. | Starts at **$20/month** (Early/Starter plan; up to $32/mo by region, capped at 20 invoices & 5–10 bills/mo) | **30-day free trial** (full feature access, no credit card required; read-only after 30 days) | **$9B–$13.5B+ Market Cap** (~NZ$2.8B / ~$1.6B–$1.9B USD FY26 revenue) |
+| **[Avalara E-Invoicing and Live Reporting](https://avalara.com)** | Global tax compliance and real-time e-invoicing API unifying PEPPOL, EU ViDA, Latin American clearance models, and automated indirect tax calculations. | Starts at **$79/month per state** (AvaTax base); mid-market e-invoicing ~$7,400+/year | **90-day developer free trial** (capped at 1,000 total transactions, ~5 orders & 5 invoices/min); free U.S. domestic e-invoicing via DBNAlliance | **$8.4B Valuation** (Vista Equity Partners acquisition; ~$780M–$800M+ ARR) |
+| **[Tipalti](https://tipalti.com)** | Global payables automation platform combining supplier tax form validation, OCR/e-invoice capture, approval workflows, and cross-border mass payouts. | Starts at **$99/month** (core AP platform; Mass Payments from $249/month) | **0-day free trial** (no self-serve trial; custom sales-guided pilot/demo only) | **$8.3B Valuation** (Series F; >$200M ARR) |
+| **[Coupa](https://coupa.com)** | Business Spend Management (BSM) platform offering compliant global e-invoicing, supplier portals, automated PO-to-invoice matching, and tax authority clearance across dozens of jurisdictions. | Starts at **~$15,000/year** (mid-market BSM implementations; enterprise $100,000+/year) | **0-day free trial** for buyers; **free-forever** Coupa Supplier Network portal for suppliers (capped free AI invoice uploads) | **$8.0B Valuation** (Thoma Bravo acquisition; ~$800M+ ARR) |
+| **[Tradeshift](https://tradeshift.com)** | Cloud-based supply chain payments and B2B e-invoicing marketplace enabling digital invoice exchange, dynamic discounting, and government tax clearance workflows. | Starts at **$0.80/transaction** for suppliers (31–300 invoices/quarter); buyer plans quote-based | **Free-forever** for suppliers up to **30 invoices/quarter**; **0-day free trial** for enterprise buyers (custom PoC/demo only) | **$2.5B Valuation** (Series F peak; ~$1.24B total funding) |
+| **[Billtrust](https://billtrust.com)** | B2B Accounts Receivable automation platform streamlining multi-channel electronic invoice presentment, customer billing portals, and automated cash application. | Starts at **~$15,000–$25,000+/year** (enterprise AR & payments, varies by invoice/payment volume) | **0-day free trial** (no self-serve trial; custom consultation & demo only) | **$1.7B Valuation** (EQT acquisition; ~$180M–$200M annual revenue) |
+| **[Pagero (by Thomson Reuters)](https://pagero.com)** | Global smart business network and PEPPOL Access Point automating cross-border e-invoicing, Continuous Transaction Controls (CTC) tax clearance, and ERP format translation across 140+ countries. | Starts at **$0/month** (Pagero Free tier); paid enterprise plans custom-quoted by ERP & volume | **Free-forever Pagero Free tier** (basic account, Smart Business Network connection, light document exchange) | **~$800M Valuation** (Thomson Reuters acquisition; ~$71M ARR pre-acquisition) |
+| **[Tungsten Network (by Kofax / Tungsten Automation)](https://tungstenautomation.com)** | Global B2B e-invoicing network providing compliant electronic invoice delivery, tax archiving, and AP automation for multinational enterprises. | Starts at **~$4,200/year** (SMB TotalAgility) or **$800/year + $0.45/invoice** (suppliers); buyer network $145,000+/year | **10-day free trial** (for Tungsten Transact/TotalAgility IDP); **0-day trial** for enterprise network (custom PoC) | **~$500M Annual Revenue** (Tungsten Automation combined; Tungsten Network ~£36M pre-acquisition) |
+| **[Sovos](https://sovos.com)** | Enterprise tax compliance software suite offering Continuous Transaction Controls (CTC), real-time e-invoice clearance, VAT reporting, and global e-archiving. | Starts at **~$15,000/year** (core tax compliance; enterprise $15,000–$250,000+/year) | **0-day free trial** (no self-serve trial; custom sales demo & PoC evaluation only) | **~$350M–$500M+ Annual Revenue** (private equity-backed by Hg & TA Associates) |
+| **[Basware](https://basware.com)** | Enterprise Accounts Payable automation and e-invoicing network connecting buyers and suppliers globally with automated invoice capture, 3-way matching, and global tax compliance. | Starts at **~£28,000/year** (~$35,000/year for ~6,000 invoices on UK G-Cloud; ~$100,000/year typical enterprise) | **0-day free trial** (no self-serve trial; custom live demo & ROI assessment only) | **~$180M–$250M Annual Revenue** (taken private by Accel-KKR) |
 
 
 
