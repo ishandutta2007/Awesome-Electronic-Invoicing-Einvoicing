@@ -115,6 +115,9 @@ Sorted by GitHub Stars_Count (descending):
 - **[phive (`phax/phive`)](https://github.com/phax/phive)** <a href="https://github.com/phax/phive/stargazers"><img src="https://img.shields.io/github/stars/phax/phive?style=social&color=white" alt="GitHub_Stars"/></a>  
   Leading open-source Java validation engine and rule repository for verifying OASIS UBL, UN/CEFACT CII, PEPPOL BIS Billing 3.0, XRechnung, and EN 16931 electronic invoices.
 
+- **[pint-om-check (`sarvin-tech/pint-om-check`)](https://github.com/sarvin-tech/pint-om-check)** <a href="https://github.com/sarvin-tech/pint-om-check/stargazers"><img src="https://img.shields.io/github/stars/sarvin-tech/pint-om-check?style=social&color=white" alt="GitHub_Stars"/></a>  
+  Open-source Node.js/TypeScript validator that checks Oman Peppol PINT OM (Fawtara) e-invoices against the official OpenPeppol Schematron rules, with no Java required.
+
 ---
 
 ## 🤝 How to Contribute
